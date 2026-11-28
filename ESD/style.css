@@ -132,12 +132,7 @@
 .men1 img{
     
     height: 150px;
-    width: 150px; 
-    transform: rotate(360deg);
-    transition-duration: 15s;
-    transition-delay: 5s;
-    transition-timing-function: ease;
-    
+    width: 150px;     
 }
 .men1 img:hover{
     transform: rotate(360deg);
