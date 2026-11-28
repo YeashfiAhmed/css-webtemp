@@ -139,6 +139,12 @@
     transition-timing-function: ease;
     
 }
+.men1 img:hover{
+    transform: rotate(360deg);
+    transition-duration: 10s;
+    transition-delay: 5ms;
+    transition-timing-function: ease;
+}
 .men1 button{
     padding: 2px;
     margin: 3px;
